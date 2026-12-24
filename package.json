@@ -1,0 +1,16 @@
+{
+  "name": "rustcommerce-book-kit",
+  "private": true,
+  "description": "Shared mdBook look and tooling for the RustCommerce books",
+  "license": "BSD-3-Clause",
+  "packageManager": "pnpm@11.5.2",
+  "devDependencies": {
+    "@semantic-release/changelog": "^6",
+    "@semantic-release/exec": "^7.0.0",
+    "@semantic-release/git": "^10",
+    "@semantic-release/github": "^12.0.0",
+    "conventional-changelog-conventionalcommits": "^9",
+    "mermaid": "11.17.2",
+    "semantic-release": "^25.0.0"
+  }
+}

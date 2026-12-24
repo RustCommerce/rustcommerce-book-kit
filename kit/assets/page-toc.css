@@ -1,0 +1,82 @@
+/* "On this page" column on the right (page-toc.js). Wide screens only:
+   below the breakpoint the headings stay in the sidebar. Colours derive from the
+   mdBook theme variables, so all themes follow. Note: mdBook sets 1rem = 10px. */
+/* No previous/next page arrows, neither on the sides nor at the bottom on small
+   screens: pages are reached from the sidebar. */
+.nav-wide-wrapper,
+.nav-wrapper {
+  display: none !important;
+}
+
+.page-toc {
+  display: none;
+}
+
+@media screen and (min-width: 1400px) {
+  :root {
+    --page-toc-width: 26rem;
+  }
+  .has-page-toc .page {
+    padding-inline-end: var(--page-toc-width);
+  }
+  /* The same list would otherwise be shown twice. */
+  .has-page-toc .chapter .on-this-page {
+    display: none;
+  }
+
+  .page-toc {
+    display: block;
+    position: fixed;
+    top: calc(var(--menu-bar-height) + 3rem);
+    right: 1.5rem;
+    box-sizing: border-box;
+    width: calc(var(--page-toc-width) - 2rem);
+    max-height: calc(100vh - var(--menu-bar-height) - 6rem);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    font-size: 0.85em;
+    line-height: 1.45;
+  }
+  .page-toc-title {
+    margin: 0 0 0.8rem;
+    color: var(--fg);
+    font-size: 0.88em;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+  .page-toc ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .page-toc li {
+    margin: 0;
+  }
+  .page-toc a {
+    display: block;
+    box-sizing: border-box;
+    min-height: 24px;
+    padding: 0.45rem 0.8rem 0.45rem 1.2rem;
+    border-inline-start: 2px solid color-mix(in srgb, var(--fg) 14%, transparent);
+    color: color-mix(in srgb, var(--fg) 82%, var(--bg));
+    text-decoration: none;
+  }
+  .page-toc .page-toc-h3 a {
+    padding-inline-start: 2.4rem;
+  }
+  .page-toc a:hover {
+    color: var(--fg);
+    background: color-mix(in srgb, var(--fg) 6%, transparent);
+  }
+  /* Not by colour alone: a marked rule and a heavier weight. */
+  .page-toc a[aria-current] {
+    border-inline-start-color: currentColor;
+    color: var(--fg);
+    font-weight: 600;
+  }
+  .page-toc a:focus-visible {
+    outline: 2px solid var(--fg);
+    outline-offset: -2px;
+  }
+}

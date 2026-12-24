@@ -1,0 +1,622 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: RustCommerce Book Kit\n"
+"POT-Creation-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"PO-Revision-Date: 2026-12-24T14:49:51+01:00\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: none\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+msgid "Summary"
+msgstr "Sommaire"
+
+msgid "Introduction"
+msgstr "Introduction"
+
+msgid "Using the kit"
+msgstr "Utiliser le kit"
+
+msgid "Add the kit to a project"
+msgstr "Ajouter le kit à un projet"
+
+msgid "Commands and configuration"
+msgstr "Commandes et configuration"
+
+msgid "Write pages"
+msgstr "Rédiger des pages"
+
+msgid "Translate a book"
+msgstr "Traduire un book"
+
+msgid "Inside the kit"
+msgstr "Dans le kit"
+
+msgid "How it works"
+msgstr "Fonctionnement"
+
+msgid "Change the kit"
+msgstr "Modifier le kit"
+
+msgid "Releases and updates"
+msgstr "Versions et mises à jour"
+
+msgid "RustCommerce Book Kit is the shared look and tooling of the RustCommerce [mdBook](https://rust-lang.github.io/mdBook/) documentations. A fix or a new feature is made once, released, and reaches every project as a version bump."
+msgstr "RustCommerce Book Kit réunit l'apparence et l'outillage communs aux documentations [mdBook](https://rust-lang.github.io/mdBook/) de RustCommerce. Un correctif ou une nouveauté se fait une seule fois, est publié, et arrive dans chaque projet sous la forme d'un changement de version."
+
+msgid "This book is built by the kit itself: what you see here is what a project gets."
+msgstr "Ce book est construit par le kit lui-même : ce que vous voyez ici est ce qu'obtient un projet."
+
+msgid "What is shared"
+msgstr "Ce qui est partagé"
+
+msgid "Shared by the kit"
+msgstr "Fourni par le kit"
+
+msgid "Owned by each project"
+msgstr "Propre à chaque projet"
+
+msgid "CSS, JavaScript and the Mermaid bundle"
+msgstr "Le CSS, le JavaScript et le paquet Mermaid"
+
+msgid "The pages and `SUMMARY.md`"
+msgstr "Les pages et `SUMMARY.md`"
+
+msgid "Build and translation scripts"
+msgstr "Les scripts de construction et de traduction"
+
+msgid "The translations in `po/`"
+msgstr "Les traductions dans `po/`"
+
+msgid "Pinned tool versions"
+msgstr "Les versions figées des outils"
+
+msgid "`book.toml`: title, URLs, redirects"
+msgstr "`book.toml` : titre, URL, redirections"
+
+msgid "Reusable CI workflow"
+msgstr "Le workflow de CI réutilisable"
+
+msgid "The pinned kit version, in `book-kit.lock`"
+msgstr "La version du kit, figée dans `book-kit.lock`"
+
+msgid "What a reader gets"
+msgstr "Ce qu'obtient le lecteur"
+
+msgid "A sidebar whose parts fold."
+msgstr "Une barre latérale dont les parties se replient."
+
+msgid "An \"On this page\" column on wide screens."
+msgstr "Une colonne « Sur cette page » sur les écrans larges."
+
+msgid "A choice of column width."
+msgstr "Le choix de la largeur de la colonne."
+
+msgid "Diagrams and images that open full screen."
+msgstr "Des diagrammes et des images qui s'ouvrent en plein écran."
+
+msgid "A link to the same page in each other language."
+msgstr "Un lien vers la même page dans chaque autre langue."
+
+msgid "A \"Skip to content\" link for keyboard users."
+msgstr "Un lien « Aller au contenu » pour la navigation au clavier."
+
+msgid "Where to start"
+msgstr "Par où commencer"
+
+msgid "To use the kit, read [Add the kit to a project](install.md)."
+msgstr "Pour utiliser le kit, lisez [Ajouter le kit à un projet](install.md)."
+
+msgid "To understand it, read [How it works](how-it-works.md)."
+msgstr "Pour le comprendre, lisez [Fonctionnement](how-it-works.md)."
+
+msgid "A project copies two files from the kit. Everything else is downloaded."
+msgstr "Un projet copie deux fichiers du kit. Tout le reste est téléchargé."
+
+msgid "Requirements"
+msgstr "Prérequis"
+
+msgid "`bash` and `curl`. On Windows, use Git Bash."
+msgstr "`bash` et `curl`. Sous Windows, utilisez Git Bash."
+
+msgid "`cargo`, to install the pinned mdBook tools."
+msgstr "`cargo`, pour installer les versions figées des outils mdBook."
+
+msgid "[`uv`](https://docs.astral.sh/uv/), to run the link and translation checks."
+msgstr "[`uv`](https://docs.astral.sh/uv/), pour vérifier les liens et les traductions."
+
+msgid "GNU gettext, only to update or check translations."
+msgstr "GNU gettext, seulement pour mettre à jour ou vérifier les traductions."
+
+msgid "Copy the two files"
+msgstr "Copier les deux fichiers"
+
+msgid "From the kit"
+msgstr "Dans le kit"
+
+msgid "To the project"
+msgstr "Dans le projet"
+
+msgid "`consumer/book.sh`"
+msgstr "`consumer/book.sh`"
+
+msgid "`scripts/book.sh`"
+msgstr "`scripts/book.sh`"
+
+msgid "`consumer/book-kit.lock`"
+msgstr "`consumer/book-kit.lock`"
+
+msgid "`book-kit.lock`"
+msgstr "`book-kit.lock`"
+
+msgid "In `book-kit.lock`, set the version of a [release](https://github.com/RustCommerce/rustcommerce-book-kit/releases) and the checksum found in its `.sha256` file."
+msgstr "Dans `book-kit.lock`, indiquez la version d'une [release](https://github.com/RustCommerce/rustcommerce-book-kit/releases) et l'empreinte donnée par son fichier `.sha256`."
+
+msgid "Adapt the project"
+msgstr "Adapter le projet"
+
+msgid "Add `book/` and `book-kit/` to `.gitignore`."
+msgstr "Ajoutez `book/` et `book-kit/` au fichier `.gitignore`."
+
+msgid "In `book.toml`, remove `additional-css` and `additional-js`: the kit adds them."
+msgstr "Dans `book.toml`, retirez `additional-css` et `additional-js` : le kit les ajoute."
+
+msgid "Delete the copies of the shared CSS and JavaScript."
+msgstr "Supprimez les copies du CSS et du JavaScript partagés."
+
+msgid "Declare the translation preprocessor:"
+msgstr "Déclarez le préprocesseur de traduction :"
+
+msgid ""
+"```toml\n"
+"[preprocessor.gettext]\n"
+"after = [\"links\"]\n"
+"```"
+msgstr "```toml\n[preprocessor.gettext]\nafter = [\"links\"]\n```"
+
+msgid "Build"
+msgstr "Construire"
+
+msgid "The book is written to `book/<language>/`, with `book/index.html` sending the reader to their language."
+msgstr "Le book est écrit dans `book/<language>/`, et `book/index.html` envoie le lecteur vers sa langue."
+
+msgid "Build in CI"
+msgstr "Construire en CI"
+
+msgid "Call the reusable workflow, pinned to a release:"
+msgstr "Appelez le workflow réutilisable, figé sur une release :"
+
+msgid "jobs"
+msgstr "jobs"
+
+msgid "book"
+msgstr "book"
+
+msgid "uses"
+msgstr "uses"
+
+msgid "RustCommerce/rustcommerce-book-kit/.github/workflows/book.yml@v1.0.0"
+msgstr "RustCommerce/rustcommerce-book-kit/.github/workflows/book.yml@v1.0.0"
+
+msgid "It checks the translations, builds the book and keeps it as an artifact named `book`. The `artifact` input changes that name."
+msgstr "Il vérifie les traductions, construit le book et le conserve comme artefact nommé `book`. L'entrée `artifact` change ce nom."
+
+msgid "Commands"
+msgstr "Commandes"
+
+msgid "Every command goes through `bash scripts/book.sh`."
+msgstr "Toutes les commandes passent par `bash scripts/book.sh`."
+
+msgid "Command"
+msgstr "Commande"
+
+msgid "What it does"
+msgstr "Effet"
+
+msgid "`build`"
+msgstr "`build`"
+
+msgid "Builds every language into `book/` and checks the links"
+msgstr "Construit toutes les langues dans `book/` et vérifie les liens"
+
+msgid "`serve`"
+msgstr "`serve`"
+
+msgid "Previews the source language and reloads on change"
+msgstr "Prévisualise la langue source et recharge à chaque changement"
+
+msgid "`check`"
+msgstr "`check`"
+
+msgid "Fails on a missing, stale or inconsistent translation"
+msgstr "Échoue si une traduction manque, est périmée ou incohérente"
+
+msgid "`update`"
+msgstr "`update`"
+
+msgid "Adds new and changed text to `po/*.po`"
+msgstr "Ajoute les textes nouveaux et modifiés aux fichiers `po/*.po`"
+
+msgid "`new LANG`"
+msgstr "`new LANG`"
+
+msgid "Starts a translation"
+msgstr "Commence une traduction"
+
+msgid "`stats`"
+msgstr "`stats`"
+
+msgid "Shows the progress of each translation"
+msgstr "Montre l'avancement de chaque traduction"
+
+msgid "`install-tools`"
+msgstr "`install-tools`"
+
+msgid "Installs the pinned mdBook tools"
+msgstr "Installe les versions figées des outils mdBook"
+
+msgid "`tools`"
+msgstr "`tools`"
+
+msgid "Fails unless the installed tools are the pinned ones"
+msgstr "Échoue si les outils installés ne sont pas les versions figées"
+
+msgid "`fetch`"
+msgstr "`fetch`"
+
+msgid "Only downloads the kit"
+msgstr "Télécharge seulement le kit"
+
+msgid "Files of a project"
+msgstr "Fichiers d'un projet"
+
+msgid "File"
+msgstr "Fichier"
+
+msgid "Role"
+msgstr "Rôle"
+
+msgid "The kit version and the checksum of its archive"
+msgstr "La version du kit et l'empreinte de son archive"
+
+msgid "`book-kit.conf`"
+msgstr "`book-kit.conf`"
+
+msgid "Optional: assets of this project only"
+msgstr "Facultatif : les ressources propres à ce projet"
+
+msgid "`book-kit/`"
+msgstr "`book-kit/`"
+
+msgid "The downloaded kit, never committed"
+msgstr "Le kit téléchargé, jamais commité"
+
+msgid "To add a stylesheet or a script of your own, list it in `book-kit.conf`, with paths separated by spaces:"
+msgstr "Pour ajouter une feuille de style ou un script propre au projet, listez-le dans `book-kit.conf`, les chemins séparés par des espaces :"
+
+msgid "\"docs/assets/own.css\""
+msgstr "\"docs/assets/own.css\""
+
+msgid "\"docs/assets/own.js\""
+msgstr "\"docs/assets/own.js\""
+
+msgid "Environment variables"
+msgstr "Variables d'environnement"
+
+msgid "Variable"
+msgstr "Variable"
+
+msgid "Effect"
+msgstr "Effet"
+
+msgid "`DOCS_SITE_URL`"
+msgstr "`DOCS_SITE_URL`"
+
+msgid "Where the site is served, used by its 404 page"
+msgstr "L'adresse où le site est servi, utilisée par sa page 404"
+
+msgid "`DOCS_SKIP_LINK_CHECK=1`"
+msgstr "`DOCS_SKIP_LINK_CHECK=1`"
+
+msgid "Skips the link check, where `uv` is missing"
+msgstr "Saute la vérification des liens, quand `uv` est absent"
+
+msgid "`BOOK_KIT_ARCHIVE`"
+msgstr "`BOOK_KIT_ARCHIVE`"
+
+msgid "Uses an archive already downloaded, same checksum"
+msgstr "Utilise une archive déjà téléchargée, avec la même empreinte"
+
+msgid "`BOOK_KIT_DIR`"
+msgstr "`BOOK_KIT_DIR`"
+
+msgid "Uses a local kit directory, without checksum"
+msgstr "Utilise un dossier local du kit, sans contrôle d'empreinte"
+
+msgid "`BOOK_KIT_REPOSITORY`"
+msgstr "`BOOK_KIT_REPOSITORY`"
+
+msgid "Downloads from another repository, such as a fork"
+msgstr "Télécharge depuis un autre dépôt, par exemple un fork"
+
+msgid "Pages are ordinary [mdBook](https://rust-lang.github.io/mdBook/) Markdown. The kit adds what follows."
+msgstr "Les pages sont du Markdown [mdBook](https://rust-lang.github.io/mdBook/) ordinaire. Le kit ajoute ce qui suit."
+
+msgid "Status labels"
+msgstr "Libellés d'état"
+
+msgid "A label shows the state of a feature. Its symbol carries the meaning, so it does not rely on colour alone."
+msgstr "Un libellé montre l'état d'une fonctionnalité. Son symbole porte le sens, qui ne dépend donc pas de la seule couleur."
+
+msgid "Markup"
+msgstr "Balisage"
+
+msgid "Result"
+msgstr "Résultat"
+
+msgid "`<span class=\"label label-ok\">OK</span>`"
+msgstr "`<span class=\"label label-ok\">OK</span>`"
+
+msgid "<span class=\"label label-ok\">OK</span>"
+msgstr "<span class=\"label label-ok\">OK</span>"
+
+msgid "`<span class=\"label label-todo\">To do</span>`"
+msgstr "`<span class=\"label label-todo\">To do</span>`"
+
+msgid "<span class=\"label label-todo\">To do</span>"
+msgstr "<span class=\"label label-todo\">À faire</span>"
+
+msgid "`<span class=\"label label-check\">To check</span>`"
+msgstr "`<span class=\"label label-check\">To check</span>`"
+
+msgid "<span class=\"label label-check\">To check</span>"
+msgstr "<span class=\"label label-check\">À vérifier</span>"
+
+msgid "`<span class=\"label label-na\">N/A</span>`"
+msgstr "`<span class=\"label label-na\">N/A</span>`"
+
+msgid "<span class=\"label label-na\">N/A</span>"
+msgstr "<span class=\"label label-na\">N/A</span>"
+
+msgid "Diagrams"
+msgstr "Diagrammes"
+
+msgid "A `mermaid` code block is drawn as a diagram. Click it to open it full screen."
+msgstr "Un bloc de code `mermaid` est dessiné sous forme de diagramme. Cliquez dessus pour l'ouvrir en plein écran."
+
+msgid "The Mermaid bundle weighs a few megabytes, so it is only added to a book that has at least one diagram."
+msgstr "Le paquet Mermaid pèse quelques mégaoctets : il n'est ajouté qu'à un book qui contient au moins un diagramme."
+
+msgid "Long pages"
+msgstr "Pages longues"
+
+msgid "The \"On this page\" column appears on screens at least 1400 pixels wide, for a page with three sections or more. It lists the headings of level 2 and 3."
+msgstr "La colonne « Sur cette page » apparaît sur les écrans d'au moins 1400 pixels de large, pour une page de trois sections ou plus. Elle liste les titres de niveau 2 et 3."
+
+msgid "Parts of the sidebar"
+msgstr "Parties de la barre latérale"
+
+msgid "Each `# Title` in `SUMMARY.md` starts a part that the reader can fold."
+msgstr "Chaque `# Title` de `SUMMARY.md` commence une partie que le lecteur peut replier."
+
+msgid "English is the source. Another language is a gettext file, `po/<lang>.po`, never a copy of the pages."
+msgstr "L'anglais est la source. Une autre langue est un fichier gettext, `po/<lang>.po`, jamais une copie des pages."
+
+msgid "Start a language"
+msgstr "Commencer une langue"
+
+msgid "Then translate each `msgstr` of `po/fr.po`. The next build adds `book/fr/` and a link to it in the menu bar."
+msgstr "Traduisez ensuite chaque `msgstr` de `po/fr.po`. La construction suivante ajoute `book/fr/` et un lien vers elle dans la barre de menu."
+
+msgid "After changing a page"
+msgstr "Après avoir modifié une page"
+
+msgid "`update` adds the new text. A message marked `fuzzy` was guessed from an older one: review it, then remove the mark."
+msgstr "`update` ajoute les nouveaux textes. Un message marqué `fuzzy` a été deviné à partir d'un ancien : relisez-le, puis retirez la marque."
+
+msgid "What is checked"
+msgstr "Ce qui est vérifié"
+
+msgid "`check` fails when:"
+msgstr "`check` échoue quand :"
+
+msgid "a message is new, changed or not translated;"
+msgstr "un message est nouveau, modifié ou non traduit ;"
+
+msgid "a translation is marked `fuzzy`;"
+msgstr "une traduction est marquée `fuzzy` ;"
+
+msgid "inline code, a link target or a heading identifier differs from the source."
+msgstr "le code en ligne, la cible d'un lien ou l'identifiant d'un titre diffère de la source."
+
+msgid "Links to a section"
+msgstr "Liens vers une section"
+
+msgid "A translated heading gets a translated anchor. Give an explicit identifier to any heading that is linked to, so the link works in every language:"
+msgstr "Un titre traduit reçoit une ancre traduite. Donnez un identifiant explicite à tout titre visé par un lien, pour que le lien fonctionne dans toutes les langues :"
+
+msgid "Tool versions"
+msgstr "Versions des outils"
+
+msgid "Another version of the extractor cuts the text differently and would mark translations as stale. The scripts therefore refuse other versions than the pinned ones."
+msgstr "Une autre version de l'extracteur découpe le texte autrement et marquerait les traductions comme périmées. Les scripts refusent donc toute autre version que celles qui sont figées."
+
+msgid "From the kit to a book"
+msgstr "Du kit au book"
+
+msgid "Fetching"
+msgstr "Récupération"
+
+msgid "`scripts/book.sh` compares the checksum in `book-kit.lock` with the one of the kit already in `book-kit/`. When they differ, it downloads the archive, checks its SHA-256 and only then replaces the directory. A wrong checksum stops the command."
+msgstr "`scripts/book.sh` compare l'empreinte de `book-kit.lock` avec celle du kit déjà présent dans `book-kit/`. Si elles diffèrent, il télécharge l'archive, vérifie son SHA-256 et ne remplace le dossier qu'ensuite. Une empreinte fausse arrête la commande."
+
+msgid "This script is the only part of the kit that a project copies, so it is the only part a release does not update. It is kept small for that reason."
+msgstr "Ce script est la seule partie du kit qu'un projet copie, donc la seule qu'une release ne met pas à jour. C'est pourquoi il reste petit."
+
+msgid "Building"
+msgstr "Construction"
+
+msgid "mdBook cannot include one `book.toml` into another. The build script therefore passes the list of shared assets through environment variables: `MDBOOK_OUTPUT__HTML__ADDITIONAL_CSS` and `MDBOOK_OUTPUT__HTML__ADDITIONAL_JS`. A new asset in the kit needs no change in any project."
+msgstr "mdBook ne sait pas inclure un `book.toml` dans un autre. Le script de construction passe donc la liste des ressources partagées par des variables d'environnement : `MDBOOK_OUTPUT__HTML__ADDITIONAL_CSS` et `MDBOOK_OUTPUT__HTML__ADDITIONAL_JS`. Une nouvelle ressource dans le kit ne demande aucune modification dans les projets."
+
+msgid "It then:"
+msgstr "Ensuite, il :"
+
+msgid "checks the tool versions;"
+msgstr "vérifie les versions des outils ;"
+
+msgid "writes the list of languages, read from `po/`;"
+msgstr "écrit la liste des langues, lue dans `po/` ;"
+
+msgid "builds one book per language;"
+msgstr "construit un book par langue ;"
+
+msgid "writes `book/index.html`, which picks the language of the browser;"
+msgstr "écrit `book/index.html`, qui choisit la langue du navigateur ;"
+
+msgid "checks every internal link and anchor."
+msgstr "vérifie chaque lien interne et chaque ancre."
+
+msgid "Layout of the repository"
+msgstr "Organisation du dépôt"
+
+msgid "Path"
+msgstr "Chemin"
+
+msgid "Content"
+msgstr "Contenu"
+
+msgid "`kit/`"
+msgstr "`kit/`"
+
+msgid "What the archive ships, with the Mermaid bundle"
+msgstr "Ce que livre l'archive, avec le paquet Mermaid"
+
+msgid "`consumer/`"
+msgstr "`consumer/`"
+
+msgid "The two files a project copies"
+msgstr "Les deux fichiers qu'un projet copie"
+
+msgid "`docs/`, `po/`"
+msgstr "`docs/`, `po/`"
+
+msgid "This book"
+msgstr "Ce book"
+
+msgid "`scripts/`"
+msgstr "`scripts/`"
+
+msgid "Packaging, and building this book"
+msgstr "L'empaquetage et la construction de ce book"
+
+msgid "`tests/test.sh`"
+msgstr "`tests/test.sh`"
+
+msgid "The self-test"
+msgstr "L'auto-test"
+
+msgid "`book-kit.json`"
+msgstr "`book-kit.json`"
+
+msgid "Renovate preset for the projects"
+msgstr "Le preset Renovate destiné aux projets"
+
+msgid "Work on this book"
+msgstr "Travailler sur ce book"
+
+msgid "This book is the test bench of the kit: a change shows here first."
+msgstr "Ce book est le banc d'essai du kit : un changement s'y voit en premier."
+
+msgid "`scripts/docs.sh` packages your working copy and builds the book with it. It takes the same commands as a project's `scripts/book.sh`. Run it again after changing a file in `kit/`."
+msgstr "`scripts/docs.sh` empaquette votre copie de travail et construit le book avec elle. Il accepte les mêmes commandes que le `scripts/book.sh` d'un projet. Relancez-le après avoir modifié un fichier de `kit/`."
+
+msgid "Try a change in a project"
+msgstr "Essayer un changement dans un projet"
+
+msgid "../rustcommerce-book-kit/kit"
+msgstr "../rustcommerce-book-kit/kit"
+
+msgid "Diagrams then show as source, because the Mermaid bundle is only in the archive."
+msgstr "Les diagrammes apparaissent alors sous forme de code source, car le paquet Mermaid n'est que dans l'archive."
+
+msgid "Self-test"
+msgstr "Auto-test"
+
+msgid "It packages the kit and uses it as a project does, on a copy of this book. It checks that the book builds, that translations are complete and that each language has the shared assets. It also checks that a wrong checksum, a broken anchor and a missing translation are refused."
+msgstr "Il empaquette le kit et l'utilise comme le ferait un projet, sur une copie de ce book. Il vérifie que le book se construit, que les traductions sont complètes et que chaque langue a les ressources partagées. Il vérifie aussi qu'une empreinte fausse, une ancre cassée et une traduction manquante sont refusées."
+
+msgid "The self-test parses the scripts but does not run them in a browser. After a change to CSS or JavaScript, look at the preview."
+msgstr "L'auto-test analyse la syntaxe des scripts mais ne les exécute pas dans un navigateur. Après un changement de CSS ou de JavaScript, regardez la prévisualisation."
+
+msgid "Publish a release"
+msgstr "Publier une release"
+
+msgid "Run the `release` workflow from `main`: **Actions > release > Run workflow**. Tick `dry_run` to only see the next version."
+msgstr "Lancez le workflow `release` depuis `main` : **Actions > release > Run workflow**. Cochez `dry_run` pour voir seulement la prochaine version."
+
+msgid "The workflow runs the self-test, then [semantic-release](https://semantic-release.gitbook.io/) publishes `book-kit-<version>.tar.gz` and its `.sha256`."
+msgstr "Le workflow exécute l'auto-test, puis [semantic-release](https://semantic-release.gitbook.io/) publie `book-kit-<version>.tar.gz` et son `.sha256`."
+
+msgid "Version numbers"
+msgstr "Numéros de version"
+
+msgid "The [Conventional Commits](https://www.conventionalcommits.org/) since the last release decide the number."
+msgstr "Les [Conventional Commits](https://www.conventionalcommits.org/) depuis la dernière release décident du numéro."
+
+msgid "Commit"
+msgstr "Commit"
+
+msgid "Release"
+msgstr "Release"
+
+msgid "Example"
+msgstr "Exemple"
+
+msgid "`fix:`"
+msgstr "`fix:`"
+
+msgid "Patch"
+msgstr "Correctif"
+
+msgid "A contrast bug in a stylesheet"
+msgstr "Un défaut de contraste dans une feuille de style"
+
+msgid "`feat:`"
+msgstr "`feat:`"
+
+msgid "Minor"
+msgstr "Mineure"
+
+msgid "A new shared component"
+msgstr "Un nouveau composant partagé"
+
+msgid "`feat!:` or `BREAKING CHANGE:`"
+msgstr "`feat!:` or `BREAKING CHANGE:`"
+
+msgid "Major"
+msgstr "Majeure"
+
+msgid "A project must change a file"
+msgstr "Un projet doit modifier un fichier"
+
+msgid "Reach the projects"
+msgstr "Atteindre les projets"
+
+msgid "A project extends the Renovate preset of the kit in its `renovate.json`:"
+msgstr "Un projet étend le preset Renovate du kit dans son `renovate.json` :"
+
+msgid "\"extends\""
+msgstr "\"extends\""
+
+msgid "\"github>RustCommerce/rustcommerce-book-kit:book-kit\""
+msgstr "\"github>RustCommerce/rustcommerce-book-kit:book-kit\""
+
+msgid "Renovate then opens a pull request that changes the version and the checksum in `book-kit.lock`. The project's CI builds its book with the new kit before you merge."
+msgstr "Renovate ouvre alors une pull request qui change la version et l'empreinte dans `book-kit.lock`. La CI du projet construit son book avec le nouveau kit avant que vous ne fusionniez."
+
+msgid "A project stays on its version until then, so an old version of its documentation can always be built again."
+msgstr "Un projet reste sur sa version jusque-là : une ancienne version de sa documentation peut toujours être reconstruite."

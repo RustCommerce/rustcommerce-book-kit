@@ -1,0 +1,13 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "description": "Updates book-kit.lock. Extend with: github>RustCommerce/rustcommerce-book-kit:book-kit",
+  "customManagers": [
+    {
+      "customType": "regex",
+      "managerFilePatterns": ["/^book-kit\\.lock$/"],
+      "matchStrings": [
+        "# renovate: datasource=(?<datasource>\\S+) depName=(?<depName>\\S+)\\s+BOOK_KIT_VERSION=(?<currentValue>\\S+)\\s+BOOK_KIT_SHA256=(?<currentDigest>[a-f0-9]{64})"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+[book]
+title = "RustCommerce Book Kit"
+description = "How the shared mdBook look and tooling of RustCommerce works"
+authors = ["RustCommerce contributors"]
+language = "en"
+src = "docs"
+
+[output.html]
+no-section-label = true
+git-repository-url = "https://github.com/RustCommerce/rustcommerce-book-kit"
+edit-url-template = "https://github.com/RustCommerce/rustcommerce-book-kit/edit/main/{path}"
+
+[preprocessor.gettext]
+after = ["links"]

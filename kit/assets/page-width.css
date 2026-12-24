@@ -1,0 +1,94 @@
+/* Column width choice (page-width.js). "normal" is what reading.css
+   sets. Note: mdBook sets 1rem = 10px. */
+html[data-page-width="wide"] {
+  --content-max-width: 1100px;
+  --measure: 84rem;
+}
+html[data-page-width="full"] {
+  --content-max-width: 100%;
+  --measure: 100%;
+}
+
+.page-width {
+  position: relative;
+  float: left;
+  display: flex;
+  align-items: center;
+}
+.page-width summary {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 24px;
+  height: var(--menu-bar-height);
+  padding: 0 8px;
+  color: var(--icons);
+  list-style: none;
+  cursor: pointer;
+}
+.page-width summary::-webkit-details-marker {
+  display: none;
+}
+.page-width summary:hover,
+.page-width[open] summary {
+  color: var(--icons-hover);
+}
+.page-width summary svg {
+  width: 1.1em;
+  height: 1.1em;
+}
+.page-width fieldset {
+  position: absolute;
+  top: calc(100% - 4px);
+  right: 0;
+  z-index: 200;
+  min-width: max-content;
+  margin: 0;
+  padding: 0.6rem;
+  border: 1px solid var(--theme-popup-border);
+  border-radius: 6px;
+  background: var(--theme-popup-bg);
+  color: var(--fg);
+  font-size: 0.9em;
+}
+/* The group is already named; the visible list needs no title. */
+.page-width legend {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+.page-width label {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  min-height: 32px;
+  padding: 0 1rem 0 0.6rem;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.page-width label:hover {
+  background: var(--theme-hover);
+}
+.page-width label:has(input:checked) {
+  font-weight: 600;
+}
+.page-width summary:focus-visible,
+.page-width label:has(input:focus-visible) {
+  outline: 2px solid var(--fg);
+  outline-offset: -2px;
+}
+
+/* On a phone the column already takes the whole screen. */
+@media (max-width: 700px) {
+  .page-width {
+    display: none;
+  }
+}
+@media print {
+  .page-width {
+    display: none;
+  }
+}

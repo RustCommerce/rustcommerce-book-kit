@@ -1,0 +1,41 @@
+# Self-test of the kit (tests/test.sh). Pin and update the actions with `pinact run -u`.
+name: ci
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_call:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@d0cc045d04ccac9d8b7881df0226f9e82c39688e # v6.8.0
+      - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
+      - uses: actions/setup-node@48b55a011bda9f5d6aeb4c2d9c7362e8dae4041e # v6.4.0
+        with:
+          node-version: 24
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+
+      - name: Install gettext
+        run: sudo apt-get update -qq && sudo apt-get install -y --no-install-recommends gettext
+
+      - name: Install mdBook and the i18n helpers
+        run: |
+          . kit/scripts/tools.versions
+          cargo install --locked "mdbook@${MDBOOK_VERSION}" "mdbook-i18n-helpers@${MDBOOK_I18N_HELPERS_VERSION}"
+
+      - name: ShellCheck
+        run: shellcheck consumer/*.sh kit/scripts/*.sh scripts/*.sh tests/*.sh
+
+      - name: Self-test
+        run: bash tests/test.sh
